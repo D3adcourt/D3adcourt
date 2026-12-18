@@ -31,6 +31,6 @@
 ---
 
 <div align="center">
-  <sub>dead by design • court is always in session • made with C#, chaos & your GIFs</sub><br>
+  <sub>design by DeadCourt • DeadCourt is always in session • made with C#, chaos & your GIFs</sub><br>
   <sub>2026</sub>
 </div>
